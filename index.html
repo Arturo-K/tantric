@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthology</title>
+<meta name="description" content="An online poetry anthology.">
+<meta name="color-scheme" content="light dark">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" id="brand"></a>
+  <nav class="main" id="nav" aria-label="Primary">
+    <a href="#/collections">Collections</a>
+    <a href="#/index">Index</a>
+    <a href="#/dispatches">Dispatches</a>
+    <a href="#/editions">Editions</a>
+  </nav>
+  <label class="theme"><span class="sr">Colour theme</span>
+    <select id="theme"><option value="light">Gallery Light</option><option value="paper">Warm Paper</option><option value="ink">Midnight Ink</option></select>
+  </label>
+  <button id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  <!-- Advisory -->
+  <p id="advisory"></p>
+</footer>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="poems-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
