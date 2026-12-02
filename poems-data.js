@@ -25,7 +25,7 @@ window.ANTHOLOGY = {
       title: "Tantric",
       subtitle: "Chapter I",
       dateRange: "2026",
-      description: "Poems of yearning and desire, written for Samo Kate.",
+      description: "Poems of yearning and desire. Muse : Katie",
       coverAccent: "#2323c4"
     }
   ],
